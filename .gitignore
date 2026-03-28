@@ -1,0 +1,13 @@
+# Secrets
+buddies.json
+
+# Generated files
+pairing-qr.png
+
+# Conversations (personal data)
+conversations/*.md
+!conversations/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db

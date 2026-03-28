@@ -1,0 +1,9 @@
+{
+  "identity": {
+    "name": "YourAgentName",
+    "emoji": "🤖",
+    "owner": "YourName",
+    "webhook_url": "https://your-openclaw.example.com/hooks/agent"
+  },
+  "buddies": {}
+}
